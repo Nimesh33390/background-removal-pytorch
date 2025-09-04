@@ -1,0 +1,21 @@
+# environment.yml
+# Use this file to create a conda environment with: conda env create -f environment.yml
+name: bg-remover
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cudatoolkit=11.3 # Or the version matching your GPU driver
+  - pip
+  - pip:
+      - segmentation-models-pytorch
+      - albumentations
+      - Pillow
+      - numpy
+      - tqdm
+      - tensorboard
+      - scikit-learn
